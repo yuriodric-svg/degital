@@ -1,0 +1,7 @@
+{
+  "name": "Kizuna: AI Virtual Boyfriend",
+  "description": "A deeply immersive virtual companion game featuring a realistic boyfriend with evolving personality, mood systems, and dynamic daily life simulations powered by Gemini AI.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
